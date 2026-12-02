@@ -18,6 +18,7 @@ A full-stack web application built for graduate students and administrators at t
 
 [Features](#-features) · [Quick Start](#-quick-start) · [Architecture](#-architecture) · [API Reference](#-api-reference) · [Contributing](#-contributing)
 
+https://drive.google.com/file/d/1pmJ6e-W4NTbK_H1xbob7cAmHTc_8-RpQ/view?usp=sharing 
 ---
 
 </div>
